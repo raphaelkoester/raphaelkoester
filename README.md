@@ -15,7 +15,7 @@ Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I b
 **At SASI**, my main work:
 
 - 🤖 **LLM agent harness.** A durable runtime for AI agents: loops, branching, tool calling, human approval pauses, forked sub-tasks with an inbox, background runs and schedules. State lives in Postgres with checkpoints, leases, advisory-locked migrations, multi-tenancy, row-level security and per-agent spend caps.
-- 📹 **IoT video platform.** Edge nodes on site connect thousands of IP cameras and recorders (ONVIF, PTZ, vendor SDKs) and stream them to browsers over **WebRTC** (WHIP/WHEP, TURN, MediaMTX). I wrote a Go (Pion) WHIP sender, GStreamer and ffmpeg pipelines, and H.264 tuning for low latency, plus GPU object detection with ONNX Runtime. The video adds up to **terabytes**.
+- 📹 **IoT video platform.** Edge nodes on site connect IP cameras and recorders (ONVIF, PTZ, vendor SDKs) and stream them to browsers over **WebRTC** (WHIP/WHEP, TURN, MediaMTX). I wrote a Go (Pion) WHIP sender, GStreamer and ffmpeg pipelines, and H.264 tuning for low latency, plus GPU object detection with ONNX Runtime. The video adds up to **terabytes**.
 - 🔌 **Real-time backbone.** A versioned, shared protocol package (100+ releases) between edge, core and UI. WebSocket gateways, event services on Elasticsearch, and webhook dispatchers.
 - 🧠 **Event-driven AI platform.** Computer-vision pipelines on Kafka (MSK): face recognition (Rekognition), entity linking, retries and tracing. Plus audio transcription, translation in 20+ languages and LLM summaries, with a realtime dashboard on Supabase.
 - 💬 **Messaging & chatbots.** WhatsApp messaging APIs and UIs, chatbots on vector stores with token-usage tracking, message redrive, and a dynamic form builder.
