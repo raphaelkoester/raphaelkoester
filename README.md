@@ -12,10 +12,16 @@ Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I b
 
 ### 🧠 What I do
 
+**At SASI**, my main work:
+
+- 🤖 **LLM agent harnesses.** Agent runtimes with loops, branching flows and tool calling, built to run real workflows.
+- ☁️ **Scalable AI platforms.** Infrastructure that serves and orchestrates AI workloads in production.
+- 📹 **IoT video at scale.** Device and camera platforms that ingest, stream and store **terabytes of video**.
+
+**Also:**
+
 - 🗺️ **Geospatial & 3D on the web.** Interactive maps, point-cloud and mesh viewers tuned to idle when nothing moves, and pipelines that turn drone and survey data into streamable formats (COPC, COG, PMTiles, GLB, Gaussian splats).
 - 📱 **Native Apple apps.** Swift, ARKit, LiDAR and Metal: capture apps that guide people while they scan a scene, plus other macOS and iOS side projects.
-- 🧩 **Platform architecture.** I've led a full backend migration from .NET to TypeScript (Bun + Hono) without stopping the product, with Postgres/Supabase schemas, row-level security and forward-only migrations.
-- 🤖 **Applied AI.** LLM assistants inside real workflows: suggesting how to map imported data, proposing asset changes for people to approve, and tool-calling agents.
 - 👁️ **Computer vision & video.** Face recognition APIs, RTSP → HLS streaming and camera monitoring dashboards.
 - 📡 **IoT & integrations.** GPS tracker servers over raw TCP protocols, Digest-auth clients and AWS middleware.
 - 🖥️ **Desktop & CAD tooling.** C# desktop apps and AutoCAD Civil 3D plugins for sewer and water network design.
