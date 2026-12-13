@@ -8,16 +8,24 @@
 
 ### 👋 About me
 
-- 🏗️ Building platforms for infrastructure assets: maps, 3D point clouds and AI assistants
-- 🏢 Engineer at **SASI**
-- 🎥 Past work: face recognition APIs, RTSP → HLS video streaming, React Native apps
-- 🍎 Lately tinkering with native **Swift** apps and **C++** audio
-- 📍 Campo Grande, MS, Brazil
+Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I build products end to end: the database, the API, the web panel, the mobile app and the desktop tools around them. Lately my work sits where **geospatial data, 3D and AI** meet.
+
+### 🧠 What I do
+
+- 🗺️ **Geospatial & 3D on the web.** Interactive maps, point-cloud and mesh viewers tuned to idle when nothing moves, and pipelines that turn drone and survey data into streamable formats (COPC, COG, PMTiles, GLB, Gaussian splats).
+- 📱 **Native Apple apps.** Swift, ARKit, LiDAR and Metal: capture apps that guide people while they scan a scene, plus other macOS and iOS side projects.
+- 🧩 **Platform architecture.** I've led a full backend migration from .NET to TypeScript (Bun + Hono) without stopping the product, with Postgres/Supabase schemas, row-level security and forward-only migrations.
+- 🤖 **Applied AI.** LLM assistants inside real workflows: suggesting how to map imported data, proposing asset changes for people to approve, and tool-calling agents.
+- 👁️ **Computer vision & video.** Face recognition APIs, RTSP → HLS streaming and camera monitoring dashboards.
+- 📡 **IoT & integrations.** GPS tracker servers over raw TCP protocols, Digest-auth clients and AWS middleware.
+- 🖥️ **Desktop & CAD tooling.** C# desktop apps and AutoCAD Civil 3D plugins for sewer and water network design.
+- 🎛️ **Audio & low-level.** A CPU-light C++20 synthesiser, just for fun.
+- 📲 **Installable web apps.** Offline-first PWAs with service workers, caching strategies and a design system built on shadcn/ui + Tailwind.
 
 ### 🧰 Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,tailwind,swift,cpp,python,postgres,supabase,azure,cloudflare,docker,lua,neovim&perline=14" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,bun,tailwind,swift,cpp,cs,python,rust,postgres,supabase,azure,aws,cloudflare,docker,neovim&perline=9" />
 </p>
 
 ### 🚀 Featured projects
@@ -27,15 +35,6 @@
 | [**DigestAxios**](https://github.com/raphaelkoester/DigestAxios) | HTTP Digest authentication for Axios (TypeScript) |
 | [**Trackertk311**](https://github.com/raphaelkoester/Trackertk311) | A server for TK311 GPS trackers |
 | [**dotfiles**](https://github.com/raphaelkoester/dotfiles) | My Neovim + terminal setup (Lua) |
-
-### 📊 GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raphaelkoester&show_icons=true&hide_border=true&bg_color=111111&title_color=FFC823&icon_color=FFC823&text_color=F3F5F8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raphaelkoester&layout=compact&hide_border=true&bg_color=111111&title_color=FFC823&text_color=F3F5F8" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raphaelkoester&bg_color=111111&color=F3F5F8&line=FFC823&point=FFFFFF&area=true&hide_border=true" />
-</div>
 
 ### 📫 Reach me
 
