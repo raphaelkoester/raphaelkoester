@@ -8,15 +8,18 @@
 
 ### 👋 About me
 
-Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I build products end to end: the database, the API, the web panel, the mobile app and the desktop tools around them. Lately my work sits where **geospatial data, 3D and AI** meet.
+Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I build products end to end: the database, the API, the web panel, the mobile app and the desktop tools around them. My focus: **AI agents, real-time video and IoT at scale**, and the cloud that runs them.
 
 ### 🧠 What I do
 
 **At SASI**, my main work:
 
-- 🤖 **LLM agent harnesses.** Agent runtimes with loops, branching flows and tool calling, built to run real workflows.
-- ☁️ **Scalable AI platforms.** Infrastructure that serves and orchestrates AI workloads in production.
-- 📹 **IoT video at scale.** Device and camera platforms that ingest, stream and store **terabytes of video**.
+- 🤖 **LLM agent harness.** A durable runtime for AI agents: loops, branching, tool calling, human approval pauses, forked sub-tasks with an inbox, background runs and schedules. State lives in Postgres with checkpoints, leases, advisory-locked migrations, multi-tenancy, row-level security and per-agent spend caps.
+- 📹 **IoT video platform.** Edge nodes on site connect thousands of IP cameras and recorders (ONVIF, PTZ, vendor SDKs) and stream them to browsers over **WebRTC** (WHIP/WHEP, TURN, MediaMTX). I wrote a Go (Pion) WHIP sender, GStreamer and ffmpeg pipelines, and H.264 tuning for low latency, plus GPU object detection with ONNX Runtime. The video adds up to **terabytes**.
+- 🔌 **Real-time backbone.** A versioned, shared protocol package (100+ releases) between edge, core and UI. WebSocket gateways, event services on Elasticsearch, and webhook dispatchers.
+- 🧠 **Event-driven AI platform.** Computer-vision pipelines on Kafka (MSK): face recognition (Rekognition), entity linking, retries and tracing. Plus audio transcription, translation in 20+ languages and LLM summaries, with a realtime dashboard on Supabase.
+- 💬 **Messaging & chatbots.** WhatsApp messaging APIs and UIs, chatbots on vector stores with token-usage tracking, message redrive, and a dynamic form builder.
+- ☸️ **Cloud & DevOps.** AWS with CDK (EKS, MSK, Lambda, ECR), Kubernetes with GitOps on ArgoCD and Kustomize, coturn, the Elastic stack and Fluent Bit, ARM runners and reusable GitHub Actions workflows.
 
 **Also:**
 
@@ -31,7 +34,7 @@ Full-stack engineer from Campo Grande, Brazil 🇧🇷, working at **SASI**. I b
 ### 🧰 Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,bun,tailwind,swift,cpp,cs,python,rust,postgres,supabase,azure,aws,cloudflare,docker,neovim&perline=9" />
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,go,python,swift,cpp,cs,postgres,supabase,redis,kafka,elasticsearch,aws,kubernetes,docker,azure,cloudflare,tailwind,neovim&perline=11" />
 </p>
 
 ### 🚀 Featured projects
